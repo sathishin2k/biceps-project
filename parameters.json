@@ -1,0 +1,32 @@
+{
+    "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+    "contentVersion": "1.0.0.0",
+    "parameters": {
+        "location": {
+            "value": "westus"
+        },
+        "environmentPrefix": {
+            "value": "demo"
+        },
+        "projectName": {
+            "value": "upwork"
+        },
+        "sqlAdminUsername": {
+            "value": "carmladmin"
+        },
+        "sqlAdminPassword": {
+            "value": "ChangeMe123!"
+        },
+        "databaseName": {
+            "value": "CarmlDatabase"
+        },
+        "tags": {
+            "value": {
+                "Environment": "Demo",
+                "Project": "CARML Infrastructure",
+                "Owner": "Upwork Client",
+                "DeploymentMethod": "Template Spec"
+            }
+        }
+    }
+}
